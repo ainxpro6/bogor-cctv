@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <title>BSW Kota Bogor - Live CCTV Command Center</title>
-  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2306b6d4' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z'/%3E%3C/svg%3E">
+
   <!-- SEO & Social Meta -->
   <meta name="description" content="Dashboard pemantau siaran langsung CCTV Kota Bogor (BSW - Bogor Single Window). Pantau arus lalu lintas, titik rawan, dan ruang publik Kota Bogor secara real-time.">
   <meta name="keywords" content="CCTV Bogor, BSW Kota Bogor, Lalu Lintas Bogor, Pantau CCTV, Live Stream CCTV Bogor, M3U8 Stream">
@@ -18,11 +19,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- HLS.js Streaming Engine -->
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.8/dist/hls.min.js"></script>
+  <!-- HLS.js Streaming Engine (with SRI) -->
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.8/dist/hls.min.js" integrity="sha384-xLhS5rbIdhv65H3GLX+caQgMSiEK/Hkw8Z6HITolgRxvXs0omcbeYD639tkJ2Wu6" crossorigin="anonymous" defer></script>
 
   <!-- Pre-scraped CCTV Catalog Data (Zero-CORS offline & standalone support) -->
-  <script src="cctv_bogor.js"></script>
+  <script src="cctv_bogor.js" defer></script>
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
@@ -35,7 +36,7 @@
         <!-- Brand Info -->
         <div class="brand-section">
           <div class="brand-badge" title="BSW Kota Bogor">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
             </svg>
           </div>
@@ -48,6 +49,8 @@
               <span>BSW • DISKOMINFO KOTA BOGOR</span>
               <span>•</span>
               <span id="clockDate">Memuat tanggal...</span>
+              <span class="tagline-sep">•</span>
+              <span id="lastScrapedInfo">Sync: --</span>
             </div>
           </div>
         </div>
@@ -58,7 +61,7 @@
             <span class="label">LIVE:</span>
             <span class="value online-val" id="onlineCount">--</span>
             <span class="label">/</span>
-            <span class="value" id="totalCount">93</span>
+            <span class="value" id="totalCount">--</span>
           </div>
           <div class="telemetry-item">
             <span class="label">WAKTU:</span>
@@ -69,13 +72,13 @@
         <!-- Action Exports -->
         <div class="nav-actions">
           <button class="btn btn-sm btn-glass" id="btnDownloadM3u" title="Unduh playlist m3u untuk VLC atau Smart TV">
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
             </svg>
             <span>M3U<span class="btn-label-long"> (VLC)</span></span>
           </button>
           <button class="btn btn-sm btn-primary" id="btnDownloadJson" title="Unduh data JSON lengkap">
-            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
             </svg>
             <span><span class="btn-label-long">Ekspor </span>JSON</span>
@@ -85,34 +88,34 @@
     </header>
 
     <!-- VIEW TABS & GRID SIZERS -->
-    <nav class="view-tabs-bar">
+    <nav class="view-tabs-bar" aria-label="Navigasi tampilan">
       <div class="tabs-container">
-        <div class="nav-tabs">
-          <button class="tab-btn active" data-tab="grid">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <div class="nav-tabs" role="tablist">
+          <button class="tab-btn active" data-tab="grid" role="tab" aria-selected="true">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
             </svg>
             <span>Semua Kamera</span>
-            <span class="badge-pill" id="activeViewCount">93</span>
+            <span class="badge-pill" id="activeViewCount">--</span>
           </button>
 
-          <button class="tab-btn" data-tab="matrix">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <button class="tab-btn" data-tab="matrix" role="tab" aria-selected="false">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/>
             </svg>
             <span>Surveillance Matrix (Multi-Cam)</span>
           </button>
 
-          <button class="tab-btn" data-tab="favorites">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <button class="tab-btn" data-tab="favorites" role="tab" aria-selected="false">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
             </svg>
             <span>Favorit Saya</span>
             <span class="badge-pill" id="favTabCount">0</span>
           </button>
 
-          <button class="tab-btn" data-tab="m3u">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <button class="tab-btn" data-tab="m3u" role="tab" aria-selected="false">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
             </svg>
             <span>Stream API & M3U Info</span>
@@ -120,11 +123,11 @@
         </div>
 
         <!-- Grid Column Density Sizers -->
-        <div class="grid-density-controls" title="Atur Kepadatan Grid">
-          <button class="density-btn" data-density="cols-1" title="1 Kolom (Penuh / HP)">1</button>
-          <button class="density-btn" data-density="cols-2" title="2 Kolom (Besar)">2</button>
-          <button class="density-btn active" data-density="cols-3" title="3 Kolom (Sedang)">3</button>
-          <button class="density-btn" data-density="cols-4" title="4 Kolom (Kompak)">4</button>
+        <div class="grid-density-controls" id="densityControls" title="Atur Kepadatan Grid">
+          <button class="density-btn" data-density="cols-1" aria-label="1 Kolom" title="1 Kolom (Penuh / HP)">1</button>
+          <button class="density-btn" data-density="cols-2" aria-label="2 Kolom" title="2 Kolom (Besar)">2</button>
+          <button class="density-btn active" data-density="cols-3" aria-label="3 Kolom" title="3 Kolom (Sedang)">3</button>
+          <button class="density-btn" data-density="cols-4" aria-label="4 Kolom" title="4 Kolom (Kompak)">4</button>
         </div>
       </div>
     </nav>
@@ -134,23 +137,23 @@
       <div class="search-row">
         <!-- Search Field -->
         <div class="search-input-box">
-          <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="search-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
           </svg>
-          <input type="text" id="searchInput" class="search-input" placeholder="Cari nama jalan, simpang, ID CCTV, atau wilayah (cth: Tugu Kujang, Pajajaran, Tajur, #75)...">
-          <button class="search-clear-btn" id="searchClearBtn" title="Hapus pencarian">✕</button>
+          <input type="text" id="searchInput" class="search-input" aria-label="Cari kamera CCTV" placeholder="Cari nama jalan, simpang, ID CCTV, atau wilayah (cth: Tugu Kujang, Pajajaran, Tajur, #75)...">
+          <button class="search-clear-btn" id="searchClearBtn" aria-label="Hapus pencarian" title="Hapus pencarian">✕</button>
         </div>
 
         <!-- Status Filter -->
         <div class="filter-selects">
-          <select id="statusSelect" class="custom-select">
+          <select id="statusSelect" class="custom-select" aria-label="Filter status kamera">
             <option value="all">Semua Status</option>
             <option value="online">Hanya Live Online</option>
             <option value="standby">Hanya Standby</option>
           </select>
 
           <!-- Sort Select -->
-          <select id="sortSelect" class="custom-select">
+          <select id="sortSelect" class="custom-select" aria-label="Urutkan kamera">
             <option value="id-asc">Urutkan: ID Terkecil</option>
             <option value="id-desc">Urutkan: ID Terbesar</option>
             <option value="name-asc">Urutkan: Nama A - Z</option>
@@ -170,7 +173,7 @@
       <!-- 1. GRID CONTAINER -->
       <div id="gridContainer">
         <div class="results-header">
-          <span id="resultsCounter">Menampilkan <strong>93</strong> CCTV</span>
+          <span id="resultsCounter">Memuat data CCTV...</span>
           <span style="font-size: 0.76rem; color: var(--text-faint);">Klik tombol play pada kartu untuk preview instan, atau "Tonton Live" untuk layar penuh</span>
         </div>
 
@@ -188,22 +191,22 @@
               <span class="live-indicator-dot"></span>
               SURVEILLANCE MATRIX WALL
             </h3>
-            <select id="matrixLayoutSelect" class="custom-select" style="height: 36px;">
+            <select id="matrixLayoutSelect" class="custom-select" style="height: 36px;" aria-label="Pilih tata letak Matrix">
               <option value="4">Tata Letak 2 x 2 (4 Kamera)</option>
               <option value="9">Tata Letak 3 x 3 (9 Kamera)</option>
             </select>
           </div>
 
-          <div style="display: flex; align-items: center; gap: 10px;">
-            <select id="matrixPresetSelect" class="custom-select" style="height: 36px;">
+          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <select id="matrixPresetSelect" class="custom-select" style="height: 36px;" aria-label="Pilih preset lokasi Matrix">
               <option value="">Pilih Preset Lokasi...</option>
               <option value="pusat_kota">Pusat Kota (Kujang, Muslihat, Juanda, Sempur)</option>
               <option value="jalan_baru">Jalan Baru & Yasmin (Sholeh Iskandar)</option>
               <option value="taman_kota">Taman-Taman Kota (Sempur, Heulang, Kencana)</option>
               <option value="tol_ciawi">Pintu Tol & Jalur Ciawi</option>
             </select>
-            <button class="btn btn-sm btn-glass" onclick="window.location.reload()" title="Refresh Matrix">
-              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <button class="btn btn-sm btn-glass" id="btnRefreshMatrix" title="Muat Ulang Stream Matrix">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
               </svg>
               <span>Refresh Feed</span>
@@ -225,14 +228,14 @@
           </p>
 
           <div style="display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap;">
-            <button class="btn btn-primary" id="btnDownloadM3u2" onclick="document.getElementById('btnDownloadM3u').click()">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <button class="btn btn-primary" id="btnDownloadM3u2">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
               </svg>
               <span>Download bogor_cctv.m3u Playlist</span>
             </button>
             <button class="btn btn-glass" id="btnDownloadCsv">
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
               </svg>
               <span>Download CSV</span>
@@ -243,8 +246,8 @@
           <ol style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.8; margin-left: 20px; margin-bottom: 24px;">
             <li>Unduh file <code>bogor_cctv.m3u</code> melalui tombol di atas.</li>
             <li>Buka <strong>VLC Media Player</strong> di komputer atau HP Anda.</li>
-            <li>Drag & drop file <code>bogor_cctv.m3u</code> ke dalam VLC, atau buka via menu <em>Media -> Open File</em>.</li>
-            <li>Daftar seluruh 93 kamera CCTV Kota Bogor akan langsung muncul di Playlist VLC dan siap ditonton tanpa jeda.</li>
+            <li>Drag &amp; drop file <code>bogor_cctv.m3u</code> ke dalam VLC, atau buka via menu <em>Media -&gt; Open File</em>.</li>
+            <li>Daftar seluruh <span id="m3uCameraCount">--</span> kamera CCTV Kota Bogor akan langsung muncul di Playlist VLC dan siap ditonton tanpa jeda.</li>
           </ol>
 
           <h3 style="font-size: 1rem; color: #38bdf8; margin-bottom: 10px;">Struktur Data JSON</h3>
@@ -263,7 +266,7 @@
     </main>
 
     <!-- CINEMA / SPOTLIGHT VIEW MODAL -->
-    <div class="modal-overlay" id="cinemaModal">
+    <div class="modal-overlay" id="cinemaModal" role="dialog" aria-modal="true" aria-labelledby="cinemaTitle" aria-hidden="true">
       <div class="modal-dialog">
         <!-- Modal Top Bar -->
         <div class="modal-header">
@@ -275,44 +278,44 @@
               <span style="font-size: 0.74rem; color: #60a5fa;" id="cinemaCategory">Kategori</span>
             </div>
           </div>
-          <button class="modal-close-btn" id="cinemaCloseBtn" title="Tutup (Esc)">✕</button>
+          <button class="modal-close-btn" id="cinemaCloseBtn" aria-label="Tutup modal" title="Tutup (Esc)">✕</button>
         </div>
 
         <!-- Video Player Window -->
         <div class="modal-player-wrap">
-          <video id="cinemaVideo" playsinline></video>
+          <video id="cinemaVideo" playsinline crossorigin="anonymous"></video>
 
           <!-- Floating Overlay Controls -->
           <div class="modal-controls-overlay">
             <div class="modal-ctrl-left">
-              <button class="ctrl-btn" id="cinemaPlayBtn" title="Putar / Jeda (Spasi)">
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              <button class="ctrl-btn" id="cinemaPlayBtn" aria-label="Putar atau Jeda" title="Putar / Jeda (Spasi)">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
               </button>
-              <button class="ctrl-btn" id="cinemaMuteBtn" title="Mute / Unmute">
-                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+              <button class="ctrl-btn" id="cinemaMuteBtn" aria-label="Mute atau Unmute" title="Mute / Unmute">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
               </button>
-              <button class="ctrl-btn" id="cinemaPrevBtn" title="Kamera Sebelumnya (Panah Kiri)">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+              <button class="ctrl-btn" id="cinemaPrevBtn" aria-label="Kamera Sebelumnya" title="Kamera Sebelumnya (Panah Kiri)">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
               </button>
-              <button class="ctrl-btn" id="cinemaNextBtn" title="Kamera Berikutnya (Panah Kanan)">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+              <button class="ctrl-btn" id="cinemaNextBtn" aria-label="Kamera Berikutnya" title="Kamera Berikutnya (Panah Kanan)">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
               </button>
             </div>
 
             <div class="modal-ctrl-right">
-              <button class="ctrl-btn" id="cinemaSnapshotBtn" title="Ambil Tangkapan Layar (Snapshot PNG)">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <button class="ctrl-btn" id="cinemaSnapshotBtn" aria-label="Ambil Tangkapan Layar PNG" title="Ambil Tangkapan Layar (Snapshot PNG)">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
                   <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
                 </svg>
               </button>
-              <button class="ctrl-btn" id="cinemaPipBtn" title="Picture in Picture (PiP)">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <button class="ctrl-btn" id="cinemaPipBtn" aria-label="Picture in Picture" title="Picture in Picture (PiP)">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2zm10 5h6v4h-6v-4z"/>
                 </svg>
               </button>
-              <button class="ctrl-btn" id="cinemaFullscreenBtn" title="Layar Penuh">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <button class="ctrl-btn" id="cinemaFullscreenBtn" aria-label="Layar Penuh" title="Layar Penuh">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
                 </svg>
               </button>
@@ -329,7 +332,7 @@
           <div style="display: flex; align-items: center; gap: 10px;">
             <a href="#" id="cinemaBswLink" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-glass" style="color: #94a3b8;">
               <span>Buka di Portal BSW</span>
-              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
               </svg>
             </a>
@@ -343,7 +346,7 @@
 
     <!-- FLOATING BACK TO TOP BUTTON -->
     <button id="btnBackToTop" class="btn-back-to-top" title="Kembali ke atas" aria-label="Kembali ke atas">
-      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
         <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
       </svg>
     </button>
@@ -356,7 +359,7 @@
           <a href="https://bsw.kotabogor.go.id/cctv" target="_blank" rel="noopener noreferrer" style="color: var(--accent-cyan);">Bogor Single Window</a>
         </div>
         <div class="footer-links">
-          <span>93 Kamera Terindeks</span>
+          <span id="footerCameraCount">-- Kamera Terindeks</span>
           <span>•</span>
           <span>Auto-Reconnected HLS Stream</span>
         </div>
@@ -365,6 +368,6 @@
   </div>
 
   <!-- Application Logic -->
-  <script src="app.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
