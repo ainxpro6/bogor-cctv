@@ -168,7 +168,11 @@
     }
 
     try {
-      if (window.BOGOR_CCTV_DATA && Array.isArray(window.BOGOR_CCTV_DATA.cameras)) {
+      if (
+        window.BOGOR_CCTV_DATA &&
+        Array.isArray(window.BOGOR_CCTV_DATA.cameras) &&
+        window.BOGOR_CCTV_DATA.cameras.length > 0
+      ) {
         state.metadata = window.BOGOR_CCTV_DATA;
         state.allCameras = window.BOGOR_CCTV_DATA.cameras;
       } else {

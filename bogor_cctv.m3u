@@ -3,9 +3,6 @@
 #EXTINF:-1 tvg-id="75" tvg-name="GANG AUT" group-title="Bogor Tengah",ARAH GANG AUT
 https://restreamer2.kotabogor.go.id/memfs/64b180ce-d237-44d9-b857-c610e1d0c75c.m3u8
 
-#EXTINF:-1 tvg-id="76" tvg-name="KAPTEN MUSLIHAT" group-title="Bogor Tengah",Simpang Kapten Muslihat-Djuanda
-https://restreamer2.kotabogor.go.id/memfs/3ec6eaf2-4da1-4adb-8c15-0251e69121d6.m3u8
-
 #EXTINF:-1 tvg-id="79" tvg-name="TUGU KUJANG" group-title="Bogor Tengah",SIMPANG TUGU KUJANG
 https://restreamer2.kotabogor.go.id/memfs/5a5cf878-9d9b-4400-a73a-27a5b24a6ec4.m3u8
 
@@ -36,20 +33,11 @@ https://restreamer2.kotabogor.go.id/memfs/b22b4de5-8c27-4a6b-81eb-70d68455c627.m
 #EXTINF:-1 tvg-id="92" tvg-name="SIMPANG DEPOM" group-title="Bogor Tengah",Jalan Ir. H. Juanda Ke arah Sempur
 https://restreamer2.kotabogor.go.id/memfs/2942b8fd-1f48-4c2c-b368-d0df0526367c.m3u8
 
-#EXTINF:-1 tvg-id="96" tvg-name="PEDATI SURKEN" group-title="Bogor Tengah",JALAN PEDATI SURKEN
-https://restreamer2.kotabogor.go.id/memfs/2ac495a8-1cf3-4451-ae8d-529b805acb71.m3u8
-
-#EXTINF:-1 tvg-id="99" tvg-name="EMPANG ARAH BNR" group-title="Bogor Selatan",JALAN RAYA EMPANG MENUJU BNR
-https://restreamer3.kotabogor.go.id/memfs/ca848bb3-3f17-4cea-8bef-d89dd116fd7c.m3u8
-
 #EXTINF:-1 tvg-id="100" tvg-name="LAWANG SEKETENG" group-title="Bogor Tengah",JALAN SURYA KENCANA DEPAN LAWANG SEKETENG
 https://restreamer2.kotabogor.go.id/memfs/0557f29a-ab7a-4c03-85fa-bcb696d7ab0c.m3u8
 
 #EXTINF:-1 tvg-id="101" tvg-name="PEDATI LAWANG" group-title="Bogor Tengah",JALAN PEDATI LAWANG
 https://restreamer2.kotabogor.go.id/memfs/7e657898-5798-48c3-8f62-63f360243ad9.m3u8
-
-#EXTINF:-1 tvg-id="103" tvg-name="DEPAN MASJID RAYA" group-title="Jl. Pajajaran",DEPAN MASJID RAYA JALAN PAJAJARAN
-https://restreamer3.kotabogor.go.id/memfs/aff6fd2d-2f56-4072-b5c3-774f07722a04.m3u8
 
 #EXTINF:-1 tvg-id="106" tvg-name="DJUANDA ARAH SURKEN" group-title="Bogor Tengah",BTM
 https://restreamer3.kotabogor.go.id/memfs/f6b50f38-9184-418e-b3f9-05faaa9b387d.m3u8
@@ -77,9 +65,6 @@ https://restreamer.kotabogor.go.id/memfs/d6ef0d86-68f1-42c9-acd7-667d05bfa463.m3
 
 #EXTINF:-1 tvg-id="119" tvg-name="TAMAN CORAT CORET ARAH DISDUKCAPIL" group-title="Bogor Utara",JL. PANDU RAYA
 https://restreamer.kotabogor.go.id/memfs/cdfdab2e-7f7d-4bd1-8a7a-698559837d91.m3u8
-
-#EXTINF:-1 tvg-id="120" tvg-name="TAMAN EKSPRESI 1" group-title="Bogor Tengah",Jl. Sempur
-https://restreamer.kotabogor.go.id/memfs/87ec2d37-4a67-4edf-a748-01e511f77585.m3u8
 
 #EXTINF:-1 tvg-id="121" tvg-name="TAMAN HEULANG 4" group-title="Tanah Sareal",Jl. Taman Heulang
 https://restreamer.kotabogor.go.id/memfs/a5658165-b05c-4a10-a8ca-951551985530.m3u8
@@ -135,11 +120,35 @@ https://restreamer2.kotabogor.go.id/memfs/a95b5688-fb04-42bc-88cb-fc9119323d72.m
 #EXTINF:-1 tvg-id="139" tvg-name="PASIR KUDA ARAH GUNUNG BATU" group-title="Bogor Barat",PASIR KUDA ARAH GUNUNG BATU
 https://restreamer2.kotabogor.go.id/memfs/b36180e0-e368-42ba-a50d-48f95db42787.m3u8
 
+#EXTINF:-1 tvg-id="142" tvg-name="PUTERAN ARAH BONDES 2" group-title="Tanah Sareal",PUTERAN ARAH BONDES 2
+https://restreamer5.kotabogor.go.id/memfs/22d63eda-40bb-4fed-95c3-7c4eeef51cbf.m3u8
+
+#EXTINF:-1 tvg-id="143" tvg-name="SIMPANG SINDANG BARANG 2" group-title="Bogor Barat",SIMPANG SINDANG BARANG 2
+https://restreamer5.kotabogor.go.id/memfs/534eb46c-159d-43c9-ae35-2f273245f257.m3u8
+
+#EXTINF:-1 tvg-id="145" tvg-name="SIMPANG SINDANG BARANG 1" group-title="Bogor Barat",SIMPANG SINDANG BARANG 1
+https://restreamer5.kotabogor.go.id/memfs/83eb5f01-df58-4cc1-8cd0-2f507be57649.m3u8
+
+#EXTINF:-1 tvg-id="146" tvg-name="SIMPANG SINDANG BARANG 3" group-title="Bogor Barat",SIMPANG SINDANG BARANG 3
+https://restreamer5.kotabogor.go.id/memfs/b85b93a4-22dd-418a-ae88-8322f0bc479f.m3u8
+
+#EXTINF:-1 tvg-id="147" tvg-name="PASAR GUNUNG BATU 2" group-title="Bogor Barat",PASAR GUNUNG BATU 2
+https://restreamer5.kotabogor.go.id/memfs/c749c699-6399-446f-9207-478be7de226d.m3u8
+
 #EXTINF:-1 tvg-id="148" tvg-name="SIMPANG BUBULAK 1" group-title="Bogor Barat",SIMPANG BUBULAK 1
 https://restreamer4.kotabogor.go.id/memfs/d8e16825-1d69-4eee-9bb9-1368131a56e7.m3u8
 
+#EXTINF:-1 tvg-id="149" tvg-name="PASAR GUNUNG BATU 1" group-title="Bogor Barat",PASAR GUNUNG BATU 1
+https://restreamer5.kotabogor.go.id/memfs/a4e728ef-9bbc-4c89-a303-9d4a160cb940.m3u8
+
+#EXTINF:-1 tvg-id="150" tvg-name="BELAKANG PASAR MAWAR -F" group-title="Bogor Tengah",BELAKANG PASAR MAWAR -F
+https://restreamer5.kotabogor.go.id/memfs/09ca573e-e121-4689-aac7-c4ee4b1278fa.m3u8
+
 #EXTINF:-1 tvg-id="151" tvg-name="SIMPANG ARAH DRAMAGA" group-title="Bogor Barat",SIMPANG ARAH DRAMAGA
 https://restreamer4.kotabogor.go.id/memfs/51e9eed5-4b9a-4d45-bd04-8e3fc7485a67.m3u8
+
+#EXTINF:-1 tvg-id="152" tvg-name="BELAKANG PASAR MAWAR 1 -P" group-title="Bogor Tengah",BELAKANG PASAR MAWAR 1 -P
+https://restreamer5.kotabogor.go.id/memfs/baccd872-4c65-4832-9f33-c5b4d467e777.m3u8
 
 #EXTINF:-1 tvg-id="154" tvg-name="JL. FALAK 2 -P" group-title="Bogor Barat",JL. FALAK 2 -P
 https://restreamer6.kotabogor.go.id/memfs/d2ef4780-f867-46f4-86a7-9923306a4701.m3u8
@@ -161,9 +170,6 @@ https://restreamer6.kotabogor.go.id/memfs/e64599b3-b253-4dcd-acca-87e158932ae4.m
 
 #EXTINF:-1 tvg-id="161" tvg-name="SIMPANG A. YANI - DADALI 2 -F" group-title="Tanah Sareal",SIMPANG A. YANI - DADALI 2 -F
 https://restreamer6.kotabogor.go.id/memfs/e41c3780-b023-4083-af93-3ece32c6c098.m3u8
-
-#EXTINF:-1 tvg-id="163" tvg-name="JL. BARU ARAH JEMBATAN" group-title="Tanah Sareal",JL. BARU ARAH JEMBATAN
-https://restreamer4.kotabogor.go.id/memfs/0316066f-7936-44ce-9acd-d2f9032d44b4.m3u8
 
 #EXTINF:-1 tvg-id="166" tvg-name="SIMPANG JL. DREDED -P" group-title="Bogor Selatan",SIMPANG JL. DREDED -P
 https://restreamer6.kotabogor.go.id/memfs/1616c078-596f-434f-96bc-d6ba04c3b85c.m3u8
@@ -228,6 +234,33 @@ https://restreamer4.kotabogor.go.id/memfs/f03456d3-1d6c-4156-b301-e66e85e1b52e.m
 #EXTINF:-1 tvg-id="187" tvg-name="KOL AHMAD SYAM 2" group-title="Bogor Timur",KOL AHMAD SYAM 2
 https://restreamer4.kotabogor.go.id/memfs/244ee10c-bbb3-4f48-852a-b7bd6fbf5aa1.m3u8
 
+#EXTINF:-1 tvg-id="189" tvg-name="DEPAN BALEBINARUM 2" group-title="Jl. Pajajaran",DEPAN BALEBINARUM 2
+https://restreamer5.kotabogor.go.id/memfs/3f83b5c2-ad43-4ecd-a935-feab4ebe5654.m3u8
+
+#EXTINF:-1 tvg-id="190" tvg-name="JL. BARU SEBELUM UNDERPASS 1" group-title="Tanah Sareal",JL. BARU SEBELUM UNDERPASS 1
+https://restreamer5.kotabogor.go.id/memfs/d220d1d8-ff5f-40ee-a3f8-019deb6bd019.m3u8
+
+#EXTINF:-1 tvg-id="191" tvg-name="JL. BARU SEBELUM UNDERPASS 2" group-title="Tanah Sareal",JL. BARU SEBELUM UNDERPASS 2
+https://restreamer5.kotabogor.go.id/memfs/9c47a00d-90ce-44de-835e-1a4d704f7901.m3u8
+
+#EXTINF:-1 tvg-id="192" tvg-name="SIMPANG MANUNGGAL" group-title="Bogor Barat",SIMPANG MANUNGGAL
+https://restreamer5.kotabogor.go.id/memfs/fafe128b-2570-4c74-9ca1-da1286fdf59d.m3u8
+
+#EXTINF:-1 tvg-id="193" tvg-name="SIMPANG YASMIN 1" group-title="Tanah Sareal",SIMPANG YASMIN 1
+https://restreamer5.kotabogor.go.id/memfs/c18014c9-7e81-4fc4-a799-b71fe2718e08.m3u8
+
+#EXTINF:-1 tvg-id="194" tvg-name="SIMPANG YASMIN 2" group-title="Tanah Sareal",SIMPANG YASMIN 2
+https://restreamer5.kotabogor.go.id/memfs/fa74138a-dd7e-4f10-8174-69475584073d.m3u8
+
+#EXTINF:-1 tvg-id="195" tvg-name="JL. BARU DEPAN UNDERPASS 2" group-title="Tanah Sareal",JL. BARU DEPAN UNDERPASS 2
+https://restreamer5.kotabogor.go.id/memfs/ad7725b1-5f9a-4ccb-97e2-9f5a68990865.m3u8
+
+#EXTINF:-1 tvg-id="196" tvg-name="JL.BARU DEPAN UNDERPASS 1" group-title="Tanah Sareal",JL.BARU DEPAN UNDERPASS 1
+https://restreamer5.kotabogor.go.id/memfs/807907af-8920-439d-9ae6-b67daa216818.m3u8
+
+#EXTINF:-1 tvg-id="197" tvg-name="PUTERAN ARAH BONDES 1" group-title="Tanah Sareal",PUTERAN ARAH BONDES 1
+https://restreamer5.kotabogor.go.id/memfs/97adb406-257a-472d-af1f-cd2978c89bdb.m3u8
+
 #EXTINF:-1 tvg-id="198" tvg-name="SIMPANG RSUD" group-title="Bogor Barat",SIMPANG RSUD
 https://restreamer4.kotabogor.go.id/memfs/5ef1d418-65ba-41da-83db-edee5beec4ff.m3u8
 
@@ -278,4 +311,82 @@ https://restreamer6.kotabogor.go.id/memfs/90031f93-8c52-4238-a51f-ee3b595e7bf7.m
 
 #EXTINF:-1 tvg-id="215" tvg-name="SIMPANG CIAWI ARAH PUNCAK" group-title="Jalur Tol & Ciawi",SIMPANG CIAWI ARAH PUNCAK
 https://restreamer6.kotabogor.go.id/memfs/2d363c58-e099-4d78-a01e-5c15726a1e3c.m3u8
+
+#EXTINF:-1 tvg-id="216" tvg-name="SUDIRMAN" group-title="Bogor Tengah",SUDIRMAN
+https://restreamer3.kotabogor.go.id/memfs/2ca21e72-597e-40d2-80d0-c39fa668ad4d.m3u8
+
+#EXTINF:-1 tvg-id="217" tvg-name="SIMPANG JAMBU DUA" group-title="Bogor Utara",SIMPANG JAMBU DUA
+https://restreamer5.kotabogor.go.id/memfs/f7a26f45-60c4-4ea6-a450-2a765a1ae292.m3u8
+
+#EXTINF:-1 tvg-id="219" tvg-name="BORR ARAH KEDUNG HALANG" group-title="Jalur Tol & Ciawi",BORR ARAH KEDUNG HALANG
+https://restreamer5.kotabogor.go.id/memfs/a2f66732-01a5-460f-a11b-79b4f7e9c1da.m3u8
+
+#EXTINF:-1 tvg-id="220" tvg-name="BORR ARAH WARUNG JAMBU" group-title="Jalur Tol & Ciawi",BORR ARAH WARUNG JAMBU
+https://restreamer5.kotabogor.go.id/memfs/5ddece95-5e07-4f52-b75e-65939caa26bc.m3u8
+
+#EXTINF:-1 tvg-id="221" tvg-name="BAJAWA ARAH MAWAR" group-title="Bogor Tengah",BAJAWA ARAH MAWAR
+https://restreamer8.kotabogor.go.id/memfs/33b6816d-0a64-452e-a0c8-9d1c0544c38e.m3u8
+
+#EXTINF:-1 tvg-id="222" tvg-name="SIMPANG PMI" group-title="Wilayah Kota Bogor",SIMPANG PMI
+https://restreamer8.kotabogor.go.id/memfs/bb1717b5-d8ec-40dc-ad64-5cdbad2e3ebc.m3u8
+
+#EXTINF:-1 tvg-id="223" tvg-name="DEPAN FRANSISKUS" group-title="Wilayah Kota Bogor",DEPAN FRANSISKUS
+https://restreamer8.kotabogor.go.id/memfs/dde4a84d-e040-41d1-a111-efe170489992.m3u8
+
+#EXTINF:-1 tvg-id="224" tvg-name="TERMINAL PINTU MASUK 1" group-title="Bogor Timur",TERMINAL PINTU MASUK 1
+https://restreamer7.kotabogor.go.id/memfs/7d2f45e4-e704-44e7-8886-41f120260e16.m3u8
+
+#EXTINF:-1 tvg-id="225" tvg-name="TERMINAL PINTU MASUK 2" group-title="Bogor Timur",TERMINAL PINTU MASUK 2
+https://restreamer7.kotabogor.go.id/memfs/a15b0abd-b4f5-4edc-bfde-012d77b48d17.m3u8
+
+#EXTINF:-1 tvg-id="226" tvg-name="TERMINAL PINTU KELUAR 1" group-title="Bogor Timur",TERMINAL PINTU KELUAR 1
+https://restreamer7.kotabogor.go.id/memfs/87af1b97-f978-42e9-a570-f6e3ad82ea7e.m3u8
+
+#EXTINF:-1 tvg-id="227" tvg-name="TAJUR BABADAK 3" group-title="Bogor Timur",TAJUR BABADAK 3
+https://restreamer7.kotabogor.go.id/memfs/e935708d-28d0-4609-81da-10d47a06d10d.m3u8
+
+#EXTINF:-1 tvg-id="228" tvg-name="TAJUR BABADAK 2" group-title="Bogor Timur",TAJUR BABADAK 2
+https://restreamer7.kotabogor.go.id/memfs/78ca7515-6547-43a1-9a42-15fac5f1e00d.m3u8
+
+#EXTINF:-1 tvg-id="229" tvg-name="TAJUR BABADAK 1" group-title="Bogor Timur",TAJUR BABADAK 1
+https://restreamer7.kotabogor.go.id/memfs/f3176a14-69ee-4905-90c3-26b499bfd73c.m3u8
+
+#EXTINF:-1 tvg-id="230" tvg-name="SIMPANG PAKUAN PADI 1" group-title="Bogor Tengah",SIMPANG PAKUAN PADI 1
+https://restreamer7.kotabogor.go.id/memfs/50f2caf1-075a-4f5f-8c12-4c2e0cb9802d.m3u8
+
+#EXTINF:-1 tvg-id="231" tvg-name="SIMPANG PAKUAN PADI 2" group-title="Bogor Tengah",SIMPANG PAKUAN PADI 2
+https://restreamer7.kotabogor.go.id/memfs/2ca2a98b-d245-4abf-8933-6e0a7f44d066.m3u8
+
+#EXTINF:-1 tvg-id="232" tvg-name="SIMPANG DUREN RAYA 1" group-title="Wilayah Kota Bogor",SIMPANG DUREN RAYA 1
+https://restreamer7.kotabogor.go.id/memfs/ca494a1c-f7c4-425f-ab0c-87504f0261a7.m3u8
+
+#EXTINF:-1 tvg-id="233" tvg-name="SIMPANG DUREN RAYA 2" group-title="Wilayah Kota Bogor",SIMPANG DUREN RAYA 2
+https://restreamer7.kotabogor.go.id/memfs/53adc799-f040-41b8-968b-3ee6f7e89c12.m3u8
+
+#EXTINF:-1 tvg-id="234" tvg-name="SIMPANG DUREN RAYA 3" group-title="Wilayah Kota Bogor",SIMPANG DUREN RAYA 3
+https://restreamer7.kotabogor.go.id/memfs/9d200341-d196-48c9-88bc-51eb12382c3e.m3u8
+
+#EXTINF:-1 tvg-id="235" tvg-name="TERMINAL PINTU KELUAR 2" group-title="Bogor Timur",TERMINAL PINTU KELUAR 2
+https://restreamer7.kotabogor.go.id/memfs/39d1b918-bb9b-4fed-9144-0fddf77bd362.m3u8
+
+#EXTINF:-1 tvg-id="236" tvg-name="SEMPLAK ARAH TUGU HELI" group-title="Bogor Barat",SEMPLAK ARAH TUGU HELI
+https://restreamer8.kotabogor.go.id/064c5a95-3163-4861-9a61-d55684e027aa.html
+
+#EXTINF:-1 tvg-id="237" tvg-name="SEMPLAK ARAH TUGU HELI 2" group-title="Bogor Barat",SEMPLAK ARAH TUGU HELI 2
+https://restreamer8.kotabogor.go.id/memfs/239e36cb-7f91-4891-961f-e14d9e9b56a9.m3u8
+
+#EXTINF:-1 tvg-id="238" tvg-name="K SIMPANG SEMPLAK 1" group-title="Bogor Barat",-K SIMPANG SEMPLAK 1
+https://restreamer8.kotabogor.go.id/memfs/7ca779ef-4747-4b06-bb43-cbeaf28f78d3.m3u8
+
+#EXTINF:-1 tvg-id="239" tvg-name="K SIMPANG SEMPLAK 2" group-title="Bogor Barat",-K SIMPANG SEMPLAK 2
+https://restreamer8.kotabogor.go.id/5d28b336-2fed-41ad-91f0-526ae18e6c11.html
+
+#EXTINF:-1 tvg-id="240" tvg-name="K SIMPANG SEMPLAK 3" group-title="Bogor Barat",-K SIMPANG SEMPLAK 3
+https://restreamer8.kotabogor.go.id/5297ae51-c80e-4f94-86ef-c6b073cf0aba.html
+
+#EXTINF:-1 tvg-id="241" tvg-name="K PTZ SIMPANG SEMPLAK 4" group-title="Bogor Barat",-K PTZ SIMPANG SEMPLAK 4
+https://restreamer8.kotabogor.go.id/5c0bbe9a-4e6f-4f9f-a1d7-acc978dbaaf3.html
+
+#EXTINF:-1 tvg-id="242" tvg-name="RE.MARTADINATA -k" group-title="Tanah Sareal",RE.MARTADINATA -k
+https://restreamer7.kotabogor.go.id/448c1669-819b-4032-93b1-b090951810a2.html
 

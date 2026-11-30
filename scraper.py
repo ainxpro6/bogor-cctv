@@ -40,14 +40,12 @@ def build_ssl_context(insecure=False):
 class CatalogParser(HTMLParser):
     """Extracts CCTV card entries (icon, detail_url, id, raw_name) from the catalog page."""
 
-    DETAIL_RE = re.compile(r"^https?://bsw\.kotabogor\.go\.id/cctv/(\d+)/detail/?$")
+    DETAIL_RE = re.compile(r"^(?:https?://bsw\.kotabogor\.go\.id)?/cctv/(\d+)/detail/?$")
 
     def __init__(self):
         super().__init__()
         self.items = []
-        self._in_card = False
-        self._card_depth = 0
-        self._current_icon = ""
+        self._div_stack = []
         self._in_link = False
         self._current_href = ""
         self._link_text_parts = []
@@ -55,22 +53,11 @@ class CatalogParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attr_map = dict(attrs)
         if tag == "div":
-            classes = (attr_map.get("class") or "").split()
-            if not self._in_card and "cctv-item" in classes:
-                self._in_card = True
-                self._card_depth = 1
-                self._current_icon = ""
-                return
-            if self._in_card:
-                self._card_depth += 1
-
-        if not self._in_card:
-            return
-
-        if tag == "img" and not self._current_icon:
+            self._div_stack.append({"icon": "", "has_link": False})
+        elif tag == "img":
             src = html.unescape((attr_map.get("src") or "").strip())
-            if src:
-                self._current_icon = src
+            if src and self._div_stack and not self._div_stack[-1]["icon"]:
+                self._div_stack[-1]["icon"] = src
         elif tag == "a":
             href = html.unescape((attr_map.get("href") or "").strip())
             if self.DETAIL_RE.match(href):
@@ -79,34 +66,46 @@ class CatalogParser(HTMLParser):
                 self._link_text_parts = []
 
     def handle_data(self, data):
-        if self._in_card and self._in_link:
+        if self._in_link:
             self._link_text_parts.append(data)
 
     def handle_endtag(self, tag):
-        if not self._in_card:
-            return
-
         if tag == "a" and self._in_link:
             match = self.DETAIL_RE.match(self._current_href)
             raw_name = html.unescape("".join(self._link_text_parts)).strip()
             if match and raw_name:
+                cid = int(match.group(1))
+                detail_url = (
+                    self._current_href
+                    if self._current_href.startswith("http")
+                    else f"https://bsw.kotabogor.go.id/cctv/{cid}/detail"
+                )
+                icon = ""
+                for frame in reversed(self._div_stack):
+                    if frame["icon"]:
+                        icon = frame["icon"]
+                        break
+                if self._div_stack:
+                    self._div_stack[-1]["has_link"] = True
                 self.items.append(
                     {
-                        "id": int(match.group(1)),
+                        "id": cid,
                         "raw_name": raw_name,
                         "name": clean_title(raw_name),
-                        "detail_url": self._current_href,
-                        "icon": self._current_icon,
+                        "detail_url": detail_url,
+                        "icon": icon,
                     }
                 )
             self._in_link = False
             self._current_href = ""
             self._link_text_parts = []
-        elif tag == "div":
-            self._card_depth -= 1
-            if self._card_depth <= 0:
-                self._in_card = False
-                self._card_depth = 0
+        elif tag == "div" and self._div_stack:
+            closed = self._div_stack.pop()
+            if self._div_stack:
+                if closed["has_link"]:
+                    self._div_stack[-1]["has_link"] = True
+                elif closed["icon"] and not self._div_stack[-1]["icon"]:
+                    self._div_stack[-1]["icon"] = closed["icon"]
 
 
 class DetailParser(HTMLParser):
@@ -209,6 +208,10 @@ CATEGORY_RULES = [
             "DRAMAGA",
             "FALAK",
             "RSUD",
+            "SINDANG BARANG",
+            "SEMPLAK",
+            "TUGU HELI",
+            "MANUNGGAL",
         ],
     ),
     (
@@ -222,6 +225,7 @@ CATEGORY_RULES = [
             "KAYU MANIS",
             "KAYUMANIS",
             "KEBON PEDES",
+            "BONDES",
             "SUKADAMAI",
             "KEDUNG BADAK",
             "SALABENDA",
@@ -246,6 +250,7 @@ CATEGORY_RULES = [
             "PARUNG BANTENG",
             "KOL AHMAD SYAM",
             "EKALOKASARI",
+            "TERMINAL",
         ],
     ),
     (
@@ -306,7 +311,7 @@ CATEGORY_RULES = [
     ),
     (
         "Jl. Pajajaran",
-        ["PAJAJARAN"],
+        ["PAJAJARAN", "BALEBINARUM"],
     ),
 ]
 
@@ -445,6 +450,8 @@ def scrape_cctv_catalog(insecure=False, workers=MAX_WORKERS):
 
     items_to_process = parse_catalog_items(raw_html)
     print(f"[+] Discovered {len(items_to_process)} CCTV items in portal.")
+    if not items_to_process:
+        raise RuntimeError("Discovered 0 CCTV items in portal; aborting without overwriting existing catalog.")
 
     results = []
     print(
@@ -514,6 +521,9 @@ def scrape_cctv_catalog(insecure=False, workers=MAX_WORKERS):
     print(f"Stream endpoints extracted: {streams_found}/{total}")
     print(f"Live active streams verified: {online_count}/{total}")
     print("=" * 60)
+
+    if streams_found == 0:
+        raise RuntimeError("Extracted 0 streaming URLs; aborting without overwriting existing catalog.")
 
     return write_outputs(results, online_count=online_count)
 

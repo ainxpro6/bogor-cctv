@@ -2,9 +2,9 @@
 window.BOGOR_CCTV_DATA = {
   "source": "BSW Kota Bogor (Bogor Single Window)",
   "source_url": "https://bsw.kotabogor.go.id/cctv",
-  "scraped_at": "2026-10-24 16:27:57",
-  "total": 93,
-  "online_count": 83,
+  "scraped_at": "2026-11-30 18:38:14",
+  "total": 131,
+  "online_count": 85,
   "cameras": [
     {
       "id": 75,
@@ -13,18 +13,6 @@ window.BOGOR_CCTV_DATA = {
       "category": "Bogor Tengah",
       "stream_url": "https://restreamer2.kotabogor.go.id/memfs/64b180ce-d237-44d9-b857-c610e1d0c75c.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/75/detail",
-      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
-      "stream_type": "HLS / m3u8"
-    },
-    {
-      "id": 76,
-      "name": "KAPTEN MUSLIHAT",
-      "full_title": "Simpang Kapten Muslihat-Djuanda",
-      "category": "Bogor Tengah",
-      "stream_url": "https://restreamer2.kotabogor.go.id/memfs/3ec6eaf2-4da1-4adb-8c15-0251e69121d6.m3u8",
-      "detail_url": "https://bsw.kotabogor.go.id/cctv/76/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
       "is_active": true,
       "status": "online",
@@ -50,8 +38,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer2.kotabogor.go.id/memfs/f707b72a-5c95-421a-9f3a-2e478794bd76.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/81/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -153,26 +141,15 @@ window.BOGOR_CCTV_DATA = {
     {
       "id": 96,
       "name": "PEDATI SURKEN",
-      "full_title": "JALAN PEDATI SURKEN",
+      "full_title": "PEDATI SURKEN",
       "category": "Bogor Tengah",
-      "stream_url": "https://restreamer2.kotabogor.go.id/memfs/2ac495a8-1cf3-4451-ae8d-529b805acb71.m3u8",
+      "stream_url": null,
       "detail_url": "https://bsw.kotabogor.go.id/cctv/96/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
-      "stream_type": "HLS / m3u8"
-    },
-    {
-      "id": 99,
-      "name": "EMPANG ARAH BNR",
-      "full_title": "JALAN RAYA EMPANG MENUJU BNR",
-      "category": "Bogor Selatan",
-      "stream_url": "https://restreamer3.kotabogor.go.id/memfs/ca848bb3-3f17-4cea-8bef-d89dd116fd7c.m3u8",
-      "detail_url": "https://bsw.kotabogor.go.id/cctv/99/detail",
-      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
       "is_active": false,
-      "status": "offline",
-      "stream_type": "HLS / m3u8"
+      "status": "error",
+      "error": "<urlopen error timed out>",
+      "stream_type": "unknown"
     },
     {
       "id": 100,
@@ -199,18 +176,6 @@ window.BOGOR_CCTV_DATA = {
       "stream_type": "HLS / m3u8"
     },
     {
-      "id": 103,
-      "name": "DEPAN MASJID RAYA",
-      "full_title": "DEPAN MASJID RAYA JALAN PAJAJARAN",
-      "category": "Jl. Pajajaran",
-      "stream_url": "https://restreamer3.kotabogor.go.id/memfs/aff6fd2d-2f56-4072-b5c3-774f07722a04.m3u8",
-      "detail_url": "https://bsw.kotabogor.go.id/cctv/103/detail",
-      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": false,
-      "status": "offline",
-      "stream_type": "HLS / m3u8"
-    },
-    {
       "id": 106,
       "name": "DJUANDA ARAH SURKEN",
       "full_title": "BTM",
@@ -218,8 +183,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer3.kotabogor.go.id/memfs/f6b50f38-9184-418e-b3f9-05faaa9b387d.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/106/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -230,8 +195,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer3.kotabogor.go.id/memfs/31b05614-19d8-492e-b244-903e8aa28292.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/107/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -319,18 +284,6 @@ window.BOGOR_CCTV_DATA = {
       "stream_type": "HLS / m3u8"
     },
     {
-      "id": 120,
-      "name": "TAMAN EKSPRESI 1",
-      "full_title": "Jl. Sempur",
-      "category": "Bogor Tengah",
-      "stream_url": "https://restreamer.kotabogor.go.id/memfs/87ec2d37-4a67-4edf-a748-01e511f77585.m3u8",
-      "detail_url": "https://bsw.kotabogor.go.id/cctv/120/detail",
-      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
-      "stream_type": "HLS / m3u8"
-    },
-    {
       "id": 121,
       "name": "TAMAN HEULANG 4",
       "full_title": "Jl. Taman Heulang",
@@ -338,8 +291,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer.kotabogor.go.id/memfs/a5658165-b05c-4a10-a8ca-951551985530.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/121/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -350,8 +303,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer2.kotabogor.go.id/memfs/81d53543-1607-45df-9d17-db70c9960345.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/122/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -374,8 +327,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer.kotabogor.go.id/memfs/a01c12ab-7fad-428c-9289-cef83ea2a64d.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/124/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -386,8 +339,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer.kotabogor.go.id/memfs/f9d2816e-3e6c-46aa-9d63-4bc1379eec51.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/126/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -398,8 +351,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer.kotabogor.go.id/memfs/aab243a3-6711-4e12-8956-b030bad6375b.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/127/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -410,8 +363,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer.kotabogor.go.id/memfs/bbee8545-0296-478a-b1dc-5312d0acab1d.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/128/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -422,8 +375,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer.kotabogor.go.id/memfs/b397dea2-8884-4c22-b6a9-f0acd0a204ea.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/129/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -446,8 +399,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer2.kotabogor.go.id/memfs/1bcb7d49-9573-4d87-9e74-b6b1a4cfdcfc.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/131/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -494,8 +447,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer3.kotabogor.go.id/memfs/e2d12ced-bcc3-4826-b872-97fcce335e93.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/135/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": false,
-      "status": "offline",
+      "is_active": true,
+      "status": "online",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -547,6 +500,66 @@ window.BOGOR_CCTV_DATA = {
       "stream_type": "HLS / m3u8"
     },
     {
+      "id": 142,
+      "name": "PUTERAN ARAH BONDES 2",
+      "full_title": "PUTERAN ARAH BONDES 2",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/22d63eda-40bb-4fed-95c3-7c4eeef51cbf.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/142/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 143,
+      "name": "SIMPANG SINDANG BARANG 2",
+      "full_title": "SIMPANG SINDANG BARANG 2",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/534eb46c-159d-43c9-ae35-2f273245f257.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/143/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 145,
+      "name": "SIMPANG SINDANG BARANG 1",
+      "full_title": "SIMPANG SINDANG BARANG 1",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/83eb5f01-df58-4cc1-8cd0-2f507be57649.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/145/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 146,
+      "name": "SIMPANG SINDANG BARANG 3",
+      "full_title": "SIMPANG SINDANG BARANG 3",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/b85b93a4-22dd-418a-ae88-8322f0bc479f.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/146/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 147,
+      "name": "PASAR GUNUNG BATU 2",
+      "full_title": "PASAR GUNUNG BATU 2",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/c749c699-6399-446f-9207-478be7de226d.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/147/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
       "id": 148,
       "name": "SIMPANG BUBULAK 1",
       "full_title": "SIMPANG BUBULAK 1",
@@ -559,12 +572,48 @@ window.BOGOR_CCTV_DATA = {
       "stream_type": "HLS / m3u8"
     },
     {
+      "id": 149,
+      "name": "PASAR GUNUNG BATU 1",
+      "full_title": "PASAR GUNUNG BATU 1",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/a4e728ef-9bbc-4c89-a303-9d4a160cb940.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/149/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 150,
+      "name": "BELAKANG PASAR MAWAR -F",
+      "full_title": "BELAKANG PASAR MAWAR -F",
+      "category": "Bogor Tengah",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/09ca573e-e121-4689-aac7-c4ee4b1278fa.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/150/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
       "id": 151,
       "name": "SIMPANG ARAH DRAMAGA",
       "full_title": "SIMPANG ARAH DRAMAGA",
       "category": "Bogor Barat",
       "stream_url": "https://restreamer4.kotabogor.go.id/memfs/51e9eed5-4b9a-4d45-bd04-8e3fc7485a67.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/151/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 152,
+      "name": "BELAKANG PASAR MAWAR 1 -P",
+      "full_title": "BELAKANG PASAR MAWAR 1 -P",
+      "category": "Bogor Tengah",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/baccd872-4c65-4832-9f33-c5b4d467e777.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/152/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
       "is_active": true,
       "status": "online",
@@ -638,8 +687,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/e64599b3-b253-4dcd-acca-87e158932ae4.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/160/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -650,20 +699,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/e41c3780-b023-4083-af93-3ece32c6c098.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/161/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
-      "stream_type": "HLS / m3u8"
-    },
-    {
-      "id": 163,
-      "name": "JL. BARU ARAH JEMBATAN",
-      "full_title": "JL. BARU ARAH JEMBATAN",
-      "category": "Tanah Sareal",
-      "stream_url": "https://restreamer4.kotabogor.go.id/memfs/0316066f-7936-44ce-9acd-d2f9032d44b4.m3u8",
-      "detail_url": "https://bsw.kotabogor.go.id/cctv/163/detail",
-      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -710,8 +747,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/a0db3c9b-7dcc-4296-b5a2-e4a740fd3b5f.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/169/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -722,8 +759,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/676bd3d3-fbd3-48b4-b40c-15bb4105876f.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/170/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -734,8 +771,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/0ce422a1-9367-40f7-8af4-71b19f32ea5a.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/171/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -782,8 +819,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/cdac6674-51b9-4987-95b0-be37ecff1c15.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/175/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -806,8 +843,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/6195a071-3f0c-48ad-b9b0-c69f9b17d38c.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/177/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -919,6 +956,114 @@ window.BOGOR_CCTV_DATA = {
       "stream_type": "HLS / m3u8"
     },
     {
+      "id": 189,
+      "name": "DEPAN BALEBINARUM 2",
+      "full_title": "DEPAN BALEBINARUM 2",
+      "category": "Jl. Pajajaran",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/3f83b5c2-ad43-4ecd-a935-feab4ebe5654.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/189/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 190,
+      "name": "JL. BARU SEBELUM UNDERPASS 1",
+      "full_title": "JL. BARU SEBELUM UNDERPASS 1",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/d220d1d8-ff5f-40ee-a3f8-019deb6bd019.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/190/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 191,
+      "name": "JL. BARU SEBELUM UNDERPASS 2",
+      "full_title": "JL. BARU SEBELUM UNDERPASS 2",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/9c47a00d-90ce-44de-835e-1a4d704f7901.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/191/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 192,
+      "name": "SIMPANG MANUNGGAL",
+      "full_title": "SIMPANG MANUNGGAL",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/fafe128b-2570-4c74-9ca1-da1286fdf59d.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/192/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 193,
+      "name": "SIMPANG YASMIN 1",
+      "full_title": "SIMPANG YASMIN 1",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/c18014c9-7e81-4fc4-a799-b71fe2718e08.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/193/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 194,
+      "name": "SIMPANG YASMIN 2",
+      "full_title": "SIMPANG YASMIN 2",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/fa74138a-dd7e-4f10-8174-69475584073d.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/194/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 195,
+      "name": "JL. BARU DEPAN UNDERPASS 2",
+      "full_title": "JL. BARU DEPAN UNDERPASS 2",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/ad7725b1-5f9a-4ccb-97e2-9f5a68990865.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/195/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 196,
+      "name": "JL.BARU DEPAN UNDERPASS 1",
+      "full_title": "JL.BARU DEPAN UNDERPASS 1",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/807907af-8920-439d-9ae6-b67daa216818.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/196/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 197,
+      "name": "PUTERAN ARAH BONDES 1",
+      "full_title": "PUTERAN ARAH BONDES 1",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/97adb406-257a-472d-af1f-cd2978c89bdb.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/197/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
       "id": 198,
       "name": "SIMPANG RSUD",
       "full_title": "SIMPANG RSUD",
@@ -938,8 +1083,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/c1f83df4-edda-4a5b-aff6-a3543236c1a6.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/199/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -950,8 +1095,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/c7615c34-0764-4770-995a-7ef81ebb1e21.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/201/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -962,8 +1107,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/cdc14643-b8fb-4509-bb43-98240d8f275a.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/202/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": false,
-      "status": "offline",
+      "is_active": true,
+      "status": "online",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -998,8 +1143,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/0746e33c-b986-46b2-b936-5139d1d144bd.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/205/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -1082,8 +1227,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer4.kotabogor.go.id/memfs/fe897984-bf97-443a-bc8d-e33ad338c470.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/212/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": true,
-      "status": "online",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -1094,8 +1239,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/ac4c90d4-28cc-40ef-93a9-71ab1175ff63.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/213/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": false,
-      "status": "offline",
+      "is_active": true,
+      "status": "online",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -1106,8 +1251,8 @@ window.BOGOR_CCTV_DATA = {
       "stream_url": "https://restreamer6.kotabogor.go.id/memfs/90031f93-8c52-4238-a51f-ee3b595e7bf7.m3u8",
       "detail_url": "https://bsw.kotabogor.go.id/cctv/214/detail",
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
-      "is_active": false,
-      "status": "offline",
+      "is_active": true,
+      "status": "online",
       "stream_type": "HLS / m3u8"
     },
     {
@@ -1120,6 +1265,318 @@ window.BOGOR_CCTV_DATA = {
       "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
       "is_active": true,
       "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 216,
+      "name": "SUDIRMAN",
+      "full_title": "SUDIRMAN",
+      "category": "Bogor Tengah",
+      "stream_url": "https://restreamer3.kotabogor.go.id/memfs/2ca21e72-597e-40d2-80d0-c39fa668ad4d.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/216/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 217,
+      "name": "SIMPANG JAMBU DUA",
+      "full_title": "SIMPANG JAMBU DUA",
+      "category": "Bogor Utara",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/f7a26f45-60c4-4ea6-a450-2a765a1ae292.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/217/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 219,
+      "name": "BORR ARAH KEDUNG HALANG",
+      "full_title": "BORR ARAH KEDUNG HALANG",
+      "category": "Jalur Tol & Ciawi",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/a2f66732-01a5-460f-a11b-79b4f7e9c1da.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/219/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 220,
+      "name": "BORR ARAH WARUNG JAMBU",
+      "full_title": "BORR ARAH WARUNG JAMBU",
+      "category": "Jalur Tol & Ciawi",
+      "stream_url": "https://restreamer5.kotabogor.go.id/memfs/5ddece95-5e07-4f52-b75e-65939caa26bc.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/220/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 221,
+      "name": "BAJAWA ARAH MAWAR",
+      "full_title": "BAJAWA ARAH MAWAR",
+      "category": "Bogor Tengah",
+      "stream_url": "https://restreamer8.kotabogor.go.id/memfs/33b6816d-0a64-452e-a0c8-9d1c0544c38e.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/221/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 222,
+      "name": "SIMPANG PMI",
+      "full_title": "SIMPANG PMI",
+      "category": "Wilayah Kota Bogor",
+      "stream_url": "https://restreamer8.kotabogor.go.id/memfs/bb1717b5-d8ec-40dc-ad64-5cdbad2e3ebc.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/222/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 223,
+      "name": "DEPAN FRANSISKUS",
+      "full_title": "DEPAN FRANSISKUS",
+      "category": "Wilayah Kota Bogor",
+      "stream_url": "https://restreamer8.kotabogor.go.id/memfs/dde4a84d-e040-41d1-a111-efe170489992.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/223/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 224,
+      "name": "TERMINAL PINTU MASUK 1",
+      "full_title": "TERMINAL PINTU MASUK 1",
+      "category": "Bogor Timur",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/7d2f45e4-e704-44e7-8886-41f120260e16.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/224/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 225,
+      "name": "TERMINAL PINTU MASUK 2",
+      "full_title": "TERMINAL PINTU MASUK 2",
+      "category": "Bogor Timur",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/a15b0abd-b4f5-4edc-bfde-012d77b48d17.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/225/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 226,
+      "name": "TERMINAL PINTU KELUAR 1",
+      "full_title": "TERMINAL PINTU KELUAR 1",
+      "category": "Bogor Timur",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/87af1b97-f978-42e9-a570-f6e3ad82ea7e.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/226/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 227,
+      "name": "TAJUR BABADAK 3",
+      "full_title": "TAJUR BABADAK 3",
+      "category": "Bogor Timur",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/e935708d-28d0-4609-81da-10d47a06d10d.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/227/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 228,
+      "name": "TAJUR BABADAK 2",
+      "full_title": "TAJUR BABADAK 2",
+      "category": "Bogor Timur",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/78ca7515-6547-43a1-9a42-15fac5f1e00d.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/228/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 229,
+      "name": "TAJUR BABADAK 1",
+      "full_title": "TAJUR BABADAK 1",
+      "category": "Bogor Timur",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/f3176a14-69ee-4905-90c3-26b499bfd73c.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/229/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 230,
+      "name": "SIMPANG PAKUAN PADI 1",
+      "full_title": "SIMPANG PAKUAN PADI 1",
+      "category": "Bogor Tengah",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/50f2caf1-075a-4f5f-8c12-4c2e0cb9802d.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/230/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 231,
+      "name": "SIMPANG PAKUAN PADI 2",
+      "full_title": "SIMPANG PAKUAN PADI 2",
+      "category": "Bogor Tengah",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/2ca2a98b-d245-4abf-8933-6e0a7f44d066.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/231/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 232,
+      "name": "SIMPANG DUREN RAYA 1",
+      "full_title": "SIMPANG DUREN RAYA 1",
+      "category": "Wilayah Kota Bogor",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/ca494a1c-f7c4-425f-ab0c-87504f0261a7.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/232/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 233,
+      "name": "SIMPANG DUREN RAYA 2",
+      "full_title": "SIMPANG DUREN RAYA 2",
+      "category": "Wilayah Kota Bogor",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/53adc799-f040-41b8-968b-3ee6f7e89c12.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/233/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 234,
+      "name": "SIMPANG DUREN RAYA 3",
+      "full_title": "SIMPANG DUREN RAYA 3",
+      "category": "Wilayah Kota Bogor",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/9d200341-d196-48c9-88bc-51eb12382c3e.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/234/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 235,
+      "name": "TERMINAL PINTU KELUAR 2",
+      "full_title": "TERMINAL PINTU KELUAR 2",
+      "category": "Bogor Timur",
+      "stream_url": "https://restreamer7.kotabogor.go.id/memfs/39d1b918-bb9b-4fed-9144-0fddf77bd362.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/235/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": true,
+      "status": "online",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 236,
+      "name": "SEMPLAK ARAH TUGU HELI",
+      "full_title": "SEMPLAK ARAH TUGU HELI",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer8.kotabogor.go.id/064c5a95-3163-4861-9a61-d55684e027aa.html",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/236/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 237,
+      "name": "SEMPLAK ARAH TUGU HELI 2",
+      "full_title": "SEMPLAK ARAH TUGU HELI 2",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer8.kotabogor.go.id/memfs/239e36cb-7f91-4891-961f-e14d9e9b56a9.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/237/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 238,
+      "name": "K SIMPANG SEMPLAK 1",
+      "full_title": "-K SIMPANG SEMPLAK 1",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer8.kotabogor.go.id/memfs/7ca779ef-4747-4b06-bb43-cbeaf28f78d3.m3u8",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/238/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 239,
+      "name": "K SIMPANG SEMPLAK 2",
+      "full_title": "-K SIMPANG SEMPLAK 2",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer8.kotabogor.go.id/5d28b336-2fed-41ad-91f0-526ae18e6c11.html",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/239/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 240,
+      "name": "K SIMPANG SEMPLAK 3",
+      "full_title": "-K SIMPANG SEMPLAK 3",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer8.kotabogor.go.id/5297ae51-c80e-4f94-86ef-c6b073cf0aba.html",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/240/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 241,
+      "name": "K PTZ SIMPANG SEMPLAK 4",
+      "full_title": "-K PTZ SIMPANG SEMPLAK 4",
+      "category": "Bogor Barat",
+      "stream_url": "https://restreamer8.kotabogor.go.id/5c0bbe9a-4e6f-4f9f-a1d7-acc978dbaaf3.html",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/241/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
+      "stream_type": "HLS / m3u8"
+    },
+    {
+      "id": 242,
+      "name": "RE.MARTADINATA -k",
+      "full_title": "RE.MARTADINATA -k",
+      "category": "Tanah Sareal",
+      "stream_url": "https://restreamer7.kotabogor.go.id/448c1669-819b-4032-93b1-b090951810a2.html",
+      "detail_url": "https://bsw.kotabogor.go.id/cctv/242/detail",
+      "icon": "https://bsw.kotabogor.go.id/uploads/icons/02102024CuGm6tHKVe.png",
+      "is_active": false,
+      "status": "offline",
       "stream_type": "HLS / m3u8"
     }
   ]
